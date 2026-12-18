@@ -18,11 +18,15 @@
 </p>
 
 <p align="center">
-  <img width="35%" src="https://jaesung8.github.io/clustersplat/static/examples/curated-comparisons/scene0000_00-obj37-q103/rendered-rgb.webp" alt="A bed with a guitar leaning against the wall beside it">
-  <img width="35%" src="https://jaesung8.github.io/clustersplat/static/examples/curated-comparisons/scene0000_00-obj37-q103/rendered-clustersplat.webp" alt="The rendered 2D mask highlights the bed and leaves the guitar in the background">
-  <img width="26.25%" src="https://jaesung8.github.io/clustersplat/static/examples/curated-comparisons/scene0000_00-obj37-q103/top-clustersplat.webp" alt="Top view of the room with the selected 3D Gaussians in yellow">
+  <em>“This is a rectangular trash can. It is <strong>to the right of another trash can</strong>.”</em>
+</p>
+
+<p align="center">
+  <img width="32%" src="https://jaesung8.github.io/clustersplat/static/examples/scenes/scene0140_00/black-bin/view-1-rgb.webp" alt="Two rectangular trash cans side by side beneath a window">
+  <img width="32%" src="https://jaesung8.github.io/clustersplat/static/examples/scenes/scene0140_00/black-bin/view-1-highlight.webp" alt="ClusterSplat highlights only the right-hand trash can in orange">
+  <img width="32%" src="https://jaesung8.github.io/clustersplat/static/examples/scenes/scene0140_00/black-bin/view-3-highlight.webp" alt="A wider view shows the same trash can highlighted beside the other bin">
   <br>
-  <em>The bed next to the guitar</em> &nbsp; Input view · 2D mask · 3D selection in yellow
+  <em>ScanRefer</em> &nbsp; The orange overlay shows the same 3D cluster from two viewpoints.
 </p>
 
 ClusterSplat locates objects in scenes reconstructed with 3D Gaussian Splatting.
