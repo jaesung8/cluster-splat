@@ -1,0 +1,65 @@
+# Python, development tools and local credentials
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+.env
+.env.*
+!.env.example
+api_key.txt
+
+# Local CUDA extensions and build products
+/submodules/langsplat-rasterization/
+/submodules/simple-knn/
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+
+# Datasets and local symlinks
+/data
+/scannet_data
+/scanrefer_data
+/opengs_output
+/pseudo_labels
+/ref_gs/
+/ref_output
+
+# Local data preparation
+/make_label/
+*pseudo_label*.py
+*pseudo_label*.sh
+convert_scannet*.py
+convert_scanrefer*.py
+/scripts/rebuttal/
+/tests/test_*p04_*.py
+/utils/scannet_constants.py
+*lerf*mask*.py
+*lerf*mask*.sh
+*mask*lerf*.py
+*mask*lerf*.sh
+
+# Model weights, generated labels and training logs
+/outputs
+/analysis_outputs
+outputs/
+output/
+runs/
+logs/
+checkpoints/
+wandb/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors
+*.bin
+*.npz
+*.npy
+*.ply
+*.partial
+*.jsonl
+*.log
+*.dump
